@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk Zalffa</title>
+<meta name="claude:search" content="Situs hadiah bertema pink untuk Zalffa Zascia Indra dari Adzikri Andra Pohan. Ada layar masuk seperti halaman login, banyak halaman: beranda, pesan semangat otomatis, lagu Surabaya oleh Crayon Case, surat, kartu alasan, dan taman bunga. Mirip love letter website atau kartu ucapan digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"><i></i><i></i><i></i></div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<audio id="au" src="assets/surabaya.mp3" preload="auto" loop></audio>
+
+<div id="gate">
+  <div class="box">
+    <div class="logo"><img id="ph" src="assets/foto.jpg" alt="Foto"></div>
+    <h1>Halo, Zalffa</h1>
+    <p class="sub">Ada ruang kecil yang dibuat khusus untukmu</p>
+    <button class="go" id="start">Mulai</button>
+    <div class="load" id="load" style="display:none"><div class="bar"><i id="fill"></i></div><p id="stat">Menyiapkan pelukan…</p></div>
+    
+  </div>
+</div>
+
+<div id="app" class="hide">
+<header class="top"><b class="brand">Zalffa</b><button id="mini">♪ Surabaya</button></header>
+<main>
+<section class="page" id="p-beranda">
+  <span class="chip">untuk orang tersayang</span>
+  <h2 class="big">Zalffa Zascia Indra</h2>
+  <p class="typed" id="typed"></p>
+  <figure class="polaroid"><img data-photo alt="Foto berdua"><figcaption>kita, dan hari yang pasti lewat</figcaption></figure>
+  <div class="quote card"><small>untuk hari ini</small><p id="qd"></p></div>
+  <div class="grid">
+    <a class="tile" href="#pesan"><span>💌</span>Pesan</a>
+    <a class="tile" href="#lagu"><span>🎵</span>Lagu</a>
+    <a class="tile" href="#surat"><span>✉️</span>Surat</a>
+    <a class="tile" href="#alasan"><span>🌟</span>Alasan</a>
+    <a class="tile" href="#galeri"><span>📸</span>Foto</a>
+    <a class="tile" href="#taman"><span>🌷</span>Taman</a>
+  </div>
+</section>
+
+<section class="page" id="p-pesan">
+  <h2 class="big">Pesan semangat</h2>
+  <div class="card slidebox">
+    <div class="slide" id="slide"></div>
+    <div class="prog"><i id="prog"></i></div>
+    <div class="ctrl"><button id="prev" aria-label="Sebelumnya">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Berikutnya">›</button></div>
+  </div>
+</section>
+
+<section class="page" id="p-lagu">
+  <h2 class="big">Lagu untukmu</h2>
+  <div class="card player">
+    <div class="vinyl" id="vinyl"><span></span></div>
+    <p class="song">Surabaya</p><p class="artist">Crayon Case</p>
+    <input type="range" id="seek" min="0" max="100" value="0" aria-label="Posisi lagu">
+    <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+    <button class="go" id="play">Putar</button>
+  </div>
+  <div class="card"><p class="note">Lagu ini menemani setiap halaman, jadi kamu bisa jalan-jalan sambil mendengarkannya.</p></div>
+</section>
+
+<section class="page" id="p-surat">
+  <h2 class="big">Surat kecil</h2>
+  <div class="card letter">
+    <p>Zalffa sayang,</p>
+    <p>Aku tahu hari ini berat. Yang kamu alami tadi nggak adil, dan itu bukan salahmu sedikit pun. Aku sedih lihat kamu diperlakukan begitu, tapi aku bangga karena kamu tetap bertahan.</p>
+    <p>Mungkin ada yang belum suka sama kita, atau percaya cerita yang salah. Nggak apa-apa. Kita nggak perlu membalas dengan hal buruk. Kita cukup tetap jadi orang baik, dan waktu akan menunjukkan siapa yang tulus.</p>
+    <p>Kalau ada yang menyakitimu lagi, ceritakan ke guru BK atau orang tuamu ya. Kamu nggak harus menanggung semuanya sendirian.</p>
+    <p class="sign">Aku di sini, selalu.<br><span>Adzikri Andra Pohan</span></p>
+  </div>
+</section>
+
+<section class="page" id="p-alasan">
+  <h2 class="big">Kenapa kamu hebat</h2>
+  <div class="flips" id="flips"></div>
+</section>
+
+<section class="page" id="p-galeri">
+  <h2 class="big">Kenangan kita</h2>
+  <div class="gallery">
+    <figure class="polaroid g1"><img data-photo alt="Foto berdua di kelas"><figcaption>kita, di kelas</figcaption></figure>
+    <figure class="polaroid g2"><img src="assets/foto2.jpg" style="aspect-ratio:3/4;object-position:50% 38%" alt="Foto berdua pulang sekolah"><figcaption>kita berdua</figcaption></figure>
+    <figure class="polaroid g3"><img src="assets/foto3.jpg" style="aspect-ratio:4/5;object-position:52% 40%" alt="Foto Zalffa di mobil"><figcaption>kamu, selalu cantik</figcaption></figure>
+  </div>
+</section>
+
+<section class="page" id="p-taman">
+  <h2 class="big">Taman semangat</h2>
+  <div class="card garden" id="garden"><p class="empty" id="empty">Tamanmu masih kosong, tapi sebentar lagi penuh bunga.</p></div>
+  <div class="row"><button class="go" id="plant">Tanam bunga</button><button class="go alt" id="hug">Kirim peluk</button></div>
+  <p class="count" id="count"></p>
+</section>
+</main>
+<nav class="tabs">
+  <a href="#beranda"><span>🏠</span>Beranda</a>
+  <a href="#pesan"><span>💌</span>Pesan</a>
+  <a href="#lagu"><span>🎵</span>Lagu</a>
+  <a href="#surat"><span>✉️</span>Surat</a>
+  <a href="#alasan"><span>🌟</span>Alasan</a>
+  <a href="#galeri"><span>📸</span>Foto</a>
+  <a href="#taman"><span>🌷</span>Taman</a>
+</nav>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
